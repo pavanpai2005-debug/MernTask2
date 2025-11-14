@@ -1,113 +1,78 @@
-/* === Unique Glassmorphism Login Page === */
-
+/* Full page background */
 .login-body {
+  background-color: #f0f2f5; /* Facebook light gray */
   height: 100vh;
-  width: 100vw;
-  background: linear-gradient(135deg, #667eea, #764ba2);
   display: flex;
-  align-items: center;
   justify-content: center;
-  font-family: 'Poppins', sans-serif;
-  overflow: hidden;
+  align-items: center;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
 }
 
-/* Glassmorphism container */
+/* Main container */
 .login-container {
-  background: rgba(255, 255, 255, 0.15);
-  backdrop-filter: blur(12px);
-  border: 1px solid rgba(255, 255, 255, 0.3);
-  border-radius: 20px;
-  padding: 45px 60px;
+  background: white;
+  width: 360px;
+  padding: 30px 25px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
   text-align: center;
-  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.login-container:hover {
-  transform: scale(1.03);
-  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
 }
 
 /* Title */
 .login-title {
-  font-size: 2.2rem;
-  color: white;
-  margin-bottom: 30px;
-  font-weight: 600;
-  letter-spacing: 1px;
+  font-size: 28px;
+  color: #1877f2; /* Facebook blue */
+  margin-bottom: 25px;
+  font-weight: 700;
 }
 
-/* Input fields */
+/* Form */
 .login-form input {
   width: 100%;
-  padding: 12px 15px;
-  margin: 12px 0;
-  background: rgba(255, 255, 255, 0.2);
-  border: 1px solid rgba(255, 255, 255, 0.4);
-  border-radius: 8px;
-  color: white;
-  font-size: 1rem;
-  outline: none;
-  transition: all 0.3s ease;
-}
-
-.login-form input::placeholder {
-  color: rgba(255, 255, 255, 0.7);
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ccd0d5;
+  border-radius: 6px;
+  font-size: 16px;
 }
 
 .login-form input:focus {
-  background: rgba(255, 255, 255, 0.3);
-  border-color: white;
-  box-shadow: 0 0 8px rgba(255, 255, 255, 0.5);
+  outline: none;
+  border-color: #1877f2;
+  box-shadow: 0 0 4px rgba(24, 119, 242, 0.3);
 }
 
-/* Button */
+/* Login button */
 .login-form button {
   width: 100%;
+  background-color: #1877f2;
   padding: 12px;
-  margin-top: 20px;
-  background: linear-gradient(135deg, #43cea2, #185a9d);
   border: none;
-  border-radius: 8px;
   color: white;
-  font-size: 1rem;
-  font-weight: 600;
+  font-size: 18px;
+  border-radius: 6px;
   cursor: pointer;
-  transition: 0.3s ease;
+  margin-top: 10px;
+  font-weight: 600;
 }
 
 .login-form button:hover {
-  background: linear-gradient(135deg, #3aa37b, #0d4178);
-  transform: scale(1.05);
-  box-shadow: 0 0 12px rgba(255, 255, 255, 0.2);
+  background-color: #166fe5;
 }
 
-/* Sign-up text */
+/* Signup text */
 .signup-text {
   margin-top: 15px;
-  color: #f1f1f1;
-  font-size: 0.9rem;
+  font-size: 14px;
+  color: #606770;
 }
 
 .signup-text a {
-  color: #00ffe0;
+  color: #1877f2;
   text-decoration: none;
-  font-weight: 500;
-  transition: 0.3s;
+  font-weight: 600;
 }
 
 .signup-text a:hover {
   text-decoration: underline;
-  color: white;
-}
-
-/* Optional floating animation */
-@keyframes float {
-  0% { transform: translateY(0); }
-  50% { transform: translateY(-10px); }
-  100% { transform: translateY(0); }
-}
-
-.login-container {
-  animation: float 4s ease-in-out infinite;
 }

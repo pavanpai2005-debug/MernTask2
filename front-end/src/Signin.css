@@ -1,118 +1,71 @@
-/* === Unique Glassmorphism Sign-Up Page === */
-
-body {
-  margin: 0;
-  padding: 0;
-  font-family: 'Poppins', sans-serif;
-}
-
+/* Background */
 .signup-container {
   height: 100vh;
-  width: 100vw;
-  background: linear-gradient(135deg, #43cea2, #185a9d);
   display: flex;
-  align-items: center;
   justify-content: center;
-  overflow: hidden;
+  align-items: center;
+  background: #f0f2f5; /* Facebook light grey */
+  font-family: Arial, sans-serif;
 }
 
-/* Glass effect box */
+/* Box */
 .signup-form {
-  background: rgba(255, 255, 255, 0.15);
-  backdrop-filter: blur(12px);
-  border: 1px solid rgba(255, 255, 255, 0.3);
-  border-radius: 20px;
-  padding: 45px 60px;
-  text-align: center;
-  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.signup-form:hover {
-  transform: scale(1.03);
-  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.35);
+  background: #fff;
+  padding: 30px 25px;
+  width: 350px;
+  border-radius: 8px;
+  box-shadow: 0px 2px 12px rgba(0,0,0,0.15);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
 }
 
 /* Title */
 .signup-title {
-  font-size: 2.2rem;
-  color: #ffffff;
-  margin-bottom: 30px;
-  font-weight: 600;
-  letter-spacing: 1px;
+  text-align: center;
+  font-size: 32px;
+  color: #1877f2; /* Facebook blue */
+  margin-bottom: 10px;
+  font-weight: bold;
 }
 
-/* Inputs */
+/* Input fields */
 .signup-form input {
-  width: 100%;
-  padding: 12px 15px;
-  margin: 12px 0;
-  background: rgba(255, 255, 255, 0.2);
-  border: 1px solid rgba(255, 255, 255, 0.4);
-  border-radius: 8px;
-  color: white;
-  font-size: 1rem;
-  outline: none;
-  transition: all 0.3s ease;
-}
-
-.signup-form input::placeholder {
-  color: rgba(255, 255, 255, 0.7);
-}
-
-.signup-form input:focus {
-  background: rgba(255, 255, 255, 0.3);
-  border-color: white;
-  box-shadow: 0 0 8px rgba(255, 255, 255, 0.5);
+  padding: 12px;
+  border: 1px solid #dddfe2;
+  border-radius: 6px;
+  font-size: 15px;
 }
 
 /* Button */
 .signup-form button {
-  width: 100%;
   padding: 12px;
-  margin-top: 20px;
-  background: linear-gradient(135deg, #667eea, #764ba2);
+  background: #1877f2;
   border: none;
-  border-radius: 8px;
   color: white;
-  font-size: 1rem;
-  font-weight: 600;
+  font-size: 17px;
+  border-radius: 6px;
   cursor: pointer;
-  transition: 0.3s ease;
+  font-weight: bold;
 }
 
 .signup-form button:hover {
-  background: linear-gradient(135deg, #5a67d8, #6b46c1);
-  transform: scale(1.05);
-  box-shadow: 0 0 12px rgba(255, 255, 255, 0.2);
+  background: #166fe5;
 }
 
-/* Login link text */
+/* Login text */
 .login-text {
-  margin-top: 15px;
-  color: #f1f1f1;
-  font-size: 0.9rem;
+  text-align: center;
+  font-size: 14px;
+  margin-top: 5px;
 }
 
 .login-text a {
-  color: #00ffe0;
+  color: #1877f2;
   text-decoration: none;
-  font-weight: 500;
-  transition: 0.3s;
+  font-weight: bold;
 }
 
 .login-text a:hover {
   text-decoration: underline;
-  color: white;
-}
-
-/* Floating animation */
-@keyframes float {
-  0% { transform: translateY(0); }
-  50% { transform: translateY(-10px); }
-  100% { transform: translateY(0); }
-}
-
-.signup-form {
-  animation: float 4s ease-in-out infinite;
 }
